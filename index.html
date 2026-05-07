@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Plan Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Escape buttonnn -->
+    <button id="quick-escape" onclick="quickExit()">X QUICK ESCAPE X</button>
+
+    <!-- The Start Screen -->
+    <div id="start-screen" class="container">
+        <h1>Safety Plan Tool</h1>
+        <p>A private space to prepare for your safety. Your data is never stored.</p>
+        <button class="btn-main" onclick="showPlan()">Open My Tool --> </button>
+        <p class="privacy-note"> All data is deleted after your PDF is Downloaded.</p>
+    </div>
+
+    <!-- After Start Screen -->
+    <div id="plan-screen" class="container" style="display:none;">
+        <button class="back-link" onclick="showStart()"> <-- Back</button>
+        
+        <!-- Checklist Plan -->
+        <div class="section">
+            <h2>1. Pack Your Bag List</h2>
+            <p>Check off items you have ready:</p>
+            <div id="list-area">
+                <label><input type="checkbox"> Identification (ID, Pasport, License etc.)</label><br>
+                <label><input type="checkbox"> Spare House/Car Keys </label><br>
+                <label><input type="checkbox"> Emergency Cash </label><br>
+                <label><input type="checkbox"> LipGloss (MakeUp, etc.) </label><br>
+                <label><input type="checkbox"> Daily Medication </label>
+            </div>
+            <!-- Custom Add -->
+            <div class="add-box">
+                <input type="text" id="add-item" placeholder="Add a custom item...">
+                <button onclick="newItem()">+ Add</button>
+            </div>
+        </div>
+
+        <!-- Contacts Call -->
+        <div class="section">
+            <h2>2. Safe Contacts</h2>
+            <p>Add trusted Person or Organization.</p>
+            <input type="text" id="c-name" placeholder="Name or Organization">
+            <input type="tel" id="c-phone" placeholder="Phone Number">
+            <button onclick="newContact()">+ Add Contact</button>
+            <ul id="contact-display"></ul>
+        </div>
+
+        <!-- Guyana Services -->
+        <div class="section">
+            <h2>3. Help Services </h2>
+            <a href="tel:914" class="help-link emergency"> Call 914 or 911 Hotline</a>
+            <a href="https://guyanapoliceforce.gy/?page_id=2067" target="_blank" class="help-link"> Guyana Police Force Online Report</a>
+            <p class="large-text">iMatter App (Domestic Violences App): 
+                <a href="https://play.google.com/store/apps/details?id=gy.techlify.moss">Android</a> | 
+                <a href="https://apps.apple.com/gy/app/imatter-gy/id1591635736">iOS</a>
+            </p>
+        </div>
+
+        <button class="btn-main download" onclick="savePDF()"> Download Safety Plan PDF </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

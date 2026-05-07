@@ -1,0 +1,116 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, sans-serif; 
+    /* Softer background Cream  */
+    background: #F6F1EE; 
+    padding: 20px; 
+}
+
+.container { 
+    max-width: 500px; 
+    margin: 40px auto; 
+    /* Pure white for the card content area */
+    background: #FFFFFF; 
+    padding: 30px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 15px rgba(80, 24, 67, 0.1); /* Subtle purple-tinted shadow */
+}
+
+/* The Panic Button  */
+#quick-escape {
+    position: fixed; 
+    top: 15px; 
+    right: 15px;
+    /* Using Purple for high visibility but kinda still match theme ig */
+    background: #8F417A; 
+    color: white; 
+    border: none;
+    padding: 12px 20px; 
+    border-radius: 30px; 
+    cursor: pointer;
+    font-weight: bold; 
+    z-index: 1000;
+    transition: background 0.3s;
+}
+
+#quick-escape:hover {
+    background: #732861; /* Quick Escape is purple*/
+}
+
+.section { 
+    border-bottom: 1px solid #FAF5F1; /* Cream for secotion */
+    padding: 20px 0; 
+}
+
+.btn-main {
+    width: 100%; 
+    padding: 15px; 
+    /* Purple for primary action */
+    background: #501843; 
+    color: white; 
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-size: 16px;
+}
+
+.btn-main.download { 
+    /* Purple for success button */
+    background: #612F56; 
+    margin-top: 20px; 
+}
+
+.help-link {
+    display: block; 
+    padding: 12px; 
+    margin: 8px 0;
+    /* Purple for the links */
+    background: #684561; 
+    color: white; 
+    text-decoration: none; 
+    border-radius: 6px; 
+    text-align: center;
+}
+
+.help-link.emergency { 
+    /* Purple again for the emergency link */
+    background: #8D487D; 
+    font-weight: bold; 
+}
+
+input { 
+    width: 95%; 
+    padding: 10px; 
+    margin: 5px 0; 
+    /* Using Cream for the backgrounds */
+    background: #FBF8F6;
+    border: 1px solid #B097AB; /* Purple for border */
+    border-radius: 4px; 
+}
+
+.small-text { 
+    font-size: 13px; 
+    color: #684561; /* Purple also for the small texts */
+}
+
+.privacy-note { 
+    font-size: 12px; 
+    text-align: center; 
+    color: #B097AB; /* Purpl for privacy note */
+    margin-top: 15px; 
+}
+
+/* Settings for download PDF */
+@media print {
+    #quick-escape, button, .add-box, input, .back-link, .privacy-note {
+        display: none !important;
+    }
+    body { background: 
+        white; 
+        padding: 0; }
+    .container { 
+        box-shadow: none; 
+        border: none; 
+        width: 100%; 
+        max-width: 100%; 
+        margin: 0; }
+}
